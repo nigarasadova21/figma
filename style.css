@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;}
+
+.course {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.course h1 {
+    font-size: 55px;
+    font-family: "Roboto Slab", serif;
+}
+
+
+.course .course-left {
+    font-size: 24px;
+    padding-top: 35px;
+    font-weight: 400;
+    line-height: 150%;
+}
+
+.course .course-left {
+    width: 662px;
+}
+
+.course .right img {
+    padding-top: 130px;
+    width: 290px;
+}
+
+.bottom {
+    padding: 80px 150px 80px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.bottom .right {
+    display: flex;
+    justify-content: space-between;
+    width: 700px;
+}
+
+.bottom .right p {
+    width: 150px;
+    font-size: 18px;
+}
+
+.right h4 {
+    font-size: 25px;
+    font-weight: 700;
+}
+
+@media screen and (min-width: 830px) and (max-width:1400px) {
+   
+
+    .course h1 {
+        font-size: 35px;
+    }
+
+   .course .course1,
+    .course2 {
+        font-size: 14px;
+        padding-top: 20px;
+        font-weight: 500;
+        line-height: 150%;
+    }
+
+    .course .course-left {
+        width: 383.41px;
+    }
+
+    .course .right img {
+        width: 164px;
+        padding-top: 130px;
+    }
+
+.course .right {
+        display: flex;
+        align-items: center;
+    }
+
+    .bottom {
+        padding: 80px 100px 50px 0;
+    }
+
+    .bottom .right {
+        width: 400px;
+    }
+
+    .bottom .right p {
+        width: 86.88px;
+        font-size: 11px;
+    }
+
+    .right h4 {
+        font-size: 15px;
+        font-weight: 700;
+        line-height: 130%;
+    }
+
+    .left img {
+        display:none;
+    }
+}
+
+@media screen and (min-width: 375px) and (max-width: 830px) {
+   
+
+    .course h1 {
+        font-size: 25px;
+    }
+
+    .course .course1,
+    .course2 {
+        font-size: 12px;
+        padding-top: 15px;
+        font-weight: 400;
+        line-height: 150%;
+    }
+
+    .course .course-left {
+        width: 308.47px;
+   
+    .course .right img {
+        width: 170.55px;
+        padding-top: 15px;
+        height:160.29px;
+    }
+
+    .course {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .bottom {
+        display: flex;
+        justify-content: center;
+        padding: 20px 0px ;
+    }
+
+    .bottom .right {
+        display: flex;
+        flex-wrap: wrap;
+        width: 240px;
+    }
+
+     .bottom .right p {
+        width: 100px;
+        font-size: 10px;
+    }
+    .bottom .right .week, .hour, .kurs{
+        width: 120px;
+        padding-bottom: 10px;
+    }
+
+    .right h4 {
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+    .left img {
+        display: none;
+    }
+}
+}
